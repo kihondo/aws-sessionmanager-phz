@@ -1,3 +1,9 @@
+### `private_dns_enabled = false`
+* AWS services and AWS Marketplace partner services only) Whether or not to associate a private hosted zone with the specified VPC. Applicable for endpoints of type Interface. Most users will want this enabled to allow services within the VPC to automatically use the endpoint. Defaults to false.
+
+* Reference: https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/vpc_endpoint#private_dns_enabled-1
+
+
 ### Install SessionManager Plugin
 ```
 https://docs.aws.amazon.com/systems-manager/latest/userguide/install-plugin-macos-overview.html
